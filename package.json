@@ -1,0 +1,16 @@
+{
+  "name": "maison-lumiere-reservations",
+  "version": "1.0.0",
+  "description": "Restaurant reservation + follow-up agent (no agent framework, no npm dependencies)",
+  "type": "module",
+  "engines": {
+    "node": ">=22.5"
+  },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server/index.js",
+    "test": "node --disable-warning=ExperimentalWarning --test test/*.test.js"
+  },
+  "dependencies": {
+    "nodemailer": "^10.6.3"
+  }
+}
